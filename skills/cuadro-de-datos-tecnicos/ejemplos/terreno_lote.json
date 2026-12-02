@@ -1,0 +1,49 @@
+{
+  "titulo": "LEVANTAMIENTO TOPOGRÁFICO · LOTE 14, MZ. C",
+  "sistema": "UTM ZONA 17 SUR, SIRGAS-REGGEN (WGS84)",
+  "vertices": [
+    {
+      "id": "1",
+      "x": 622120.512,
+      "y": 9251340.247
+    },
+    {
+      "id": "2",
+      "x": 622152.318,
+      "y": 9251347.905
+    },
+    {
+      "id": "3",
+      "x": 622160.774,
+      "y": 9251318.63
+    },
+    {
+      "id": "4",
+      "x": 622149.201,
+      "y": 9251296.112
+    },
+    {
+      "id": "5",
+      "x": 622118.093,
+      "y": 9251301.884
+    }
+  ],
+  "colindancias": [
+    "Lote 13",
+    "Calle Los Robles (vía pública)",
+    "Lote 15",
+    "Parque (aporte reglamentario)",
+    "Calle Los Algarrobos"
+  ],
+  "membrete": {
+    "proyecto": "LEVANTAMIENTO TOPOGRÁFICO",
+    "plano": "PLANO PERIMÉTRICO Y CUADRO DE DATOS TÉCNICOS",
+    "ubicacion": "LOTE 14, MZ. C, URB. LOS ROBLES, CHICLAYO",
+    "propietario": "NOMBRE DEL PROPIETARIO",
+    "proyecto_por": "ING./ARQ. CIP/CAP N° 000000",
+    "reviso": "-",
+    "fecha": "DIC 2026",
+    "escala": "1:500",
+    "clave": "T-01"
+  }
+}
