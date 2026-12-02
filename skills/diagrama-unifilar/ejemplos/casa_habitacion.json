@@ -1,0 +1,28 @@
+{
+  "titulo": "INSTALACIONES ELÉCTRICAS · VIVIENDA UNIFAMILIAR 2 PISOS",
+  "suministro": "monofasico",
+  "fp": 0.9,
+  "factor_demanda": 0.8,
+  "circuitos": [
+    {"id": "C1", "descripcion": "Alumbrado 1er piso", "watts": 960, "longitud_m": 18},
+    {"id": "C2", "descripcion": "Alumbrado 2do piso", "watts": 840, "longitud_m": 22},
+    {"id": "C3", "descripcion": "Tomacorrientes sala-comedor", "watts": 1440, "longitud_m": 15},
+    {"id": "C4", "descripcion": "Tomacorrientes dormitorios", "watts": 1620, "longitud_m": 24},
+    {"id": "C5", "descripcion": "Tomacorrientes cocina", "watts": 1800, "longitud_m": 12},
+    {"id": "C6", "descripcion": "Lavadora", "watts": 1200, "longitud_m": 20},
+    {"id": "C7", "descripcion": "Aire acondicionado 12 000 BTU", "watts": 1250, "longitud_m": 16},
+    {"id": "C8", "descripcion": "Electrobomba 1/2 HP", "watts": 750, "longitud_m": 30}
+  ],
+  "longitud_alimentador": 12,
+  "membrete": {
+    "proyecto": "VIVIENDA UNIFAMILIAR 2 PISOS",
+    "plano": "DIAGRAMA UNIFILAR Y CUADRO DE CARGAS",
+    "ubicacion": "LOTE 14, MZ. C, URB. LOS ROBLES, CHICLAYO",
+    "propietario": "NOMBRE DEL PROPIETARIO",
+    "proyecto_por": "ING. NOMBRE APELLIDO, CIP N° 000000",
+    "reviso": "-",
+    "fecha": "DIC 2026",
+    "escala": "S/E",
+    "clave": "IE-01"
+  }
+}
